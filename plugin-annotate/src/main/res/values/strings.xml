@@ -1,0 +1,20 @@
+<resources>
+    <string name="plugin_app_name">Obscura Annotate</string>
+    <string name="plugin_badge_offline">Anotasi &amp; Form · Offline</string>
+    <string name="desc">Pilih PDF, tandai stabilo dengan seret jari, ketuk halaman untuk menempel teks formulir atau centang, lalu simpan bersih secara lokal.</string>
+    <string name="pick_pdf_button">Pilih Berkas PDF</string>
+    <string name="tool_highlight">Stabilo</string>
+    <string name="tool_text">Teks Form</string>
+    <string name="tool_check">Centang</string>
+    <string name="text_stamp_hint">Ketik teks yang ingin ditempel di halaman…</string>
+    <string name="clear_page">Hapus Hal. Ini</string>
+    <string name="output_name_label">Nama berkas hasil</string>
+    <string name="action_apply">Simpan Anotasi PDF</string>
+    <string name="processing_label">Menyimpan anotasi ke PDF…</string>
+    <string name="result_ready_title">PDF beranotasi siap</string>
+    <string name="action_save_public">Simpan ke Documents/Obscura</string>
+    <string name="action_share">Bagikan PDF</string>
+    <string name="result_saved_public">Tersimpan di Documents/Obscura.</string>
+    <string name="action_close">Tutup</string>
+    <string name="error_generic">Gagal memproses anotasi PDF.</string>
+</resources>

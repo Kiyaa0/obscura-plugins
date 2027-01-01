@@ -1,0 +1,32 @@
+<resources>
+    <string name="plugin_app_name">Obscura OCR</string>
+    <string name="plugin_badge_offline">OCR On-Device · Offline</string>
+
+    <string name="mode_extract">Ekstrak Teks</string>
+    <string name="mode_searchable">Searchable PDF</string>
+
+    <string name="extract_desc">Baca teks dari foto dokumen atau berkas PDF secara offline di HP-mu. Salin atau simpan sebagai .txt.</string>
+    <string name="searchable_desc">Sisipkan lapisan teks tersembunyi pada hasil pindaian gambar/PDF agar isinya bisa dicari (Ctrl+F) dan disalin.</string>
+
+    <string name="pick_image_button">Pilih Gambar</string>
+    <string name="pick_pdf_button">Pilih PDF</string>
+    <string name="action_run_ocr">Baca Teks Sekarang</string>
+    <string name="action_build_searchable">Buat Searchable PDF</string>
+    <string name="processing_label">Membaca teks di perangkat…</string>
+
+    <string name="result_text_title">Hasil Ekstraksi Teks</string>
+    <string name="result_empty_text">Tidak ada teks yang terdeteksi pada dokumen ini.</string>
+    <string name="action_copy_text">Salin Teks</string>
+    <string name="action_save_txt">Simpan .txt ke Documents/Obscura</string>
+    <string name="action_share_text">Bagikan Teks</string>
+    <string name="copied_notice">Teks disalin ke papan klip.</string>
+    <string name="saved_txt_notice">Berkas .txt disimpan di Documents/Obscura.</string>
+
+    <string name="result_pdf_title">Searchable PDF siap dipakai</string>
+    <string name="action_save_pdf">Simpan ke Documents/Obscura</string>
+    <string name="action_share_pdf">Bagikan PDF</string>
+    <string name="saved_pdf_notice">Searchable PDF disimpan di Documents/Obscura.</string>
+    <string name="output_name_label">Nama berkas hasil</string>
+    <string name="action_close">Tutup</string>
+    <string name="error_generic">Gagal memproses OCR pada berkas ini.</string>
+</resources>

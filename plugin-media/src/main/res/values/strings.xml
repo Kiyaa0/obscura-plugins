@@ -1,0 +1,19 @@
+<resources>
+    <string name="plugin_app_name">Obscura Media</string>
+    <string name="plugin_badge_offline">Olah Foto &amp; Hapus EXIF · Offline</string>
+    <string name="desc">Hapus metadata EXIF/GPS foto secara permanen, perkecil ukuran massal, atau konversi format (HEIC/PNG/WebP → JPG/PNG/WebP) langsung di perangkatmu.</string>
+    <string name="pick_photos_button">Pilih Foto (Bisa Banyak)</string>
+    <string name="selected_count">%1$d foto siap dibersihkan &amp; diproses</string>
+    <string name="format_label">Format keluaran</string>
+    <string name="quality_label">Kualitas kompresi</string>
+    <string name="resize_label">Batas resolusi sisi terpanjang</string>
+    <string name="resize_original">Asli</string>
+    <string name="action_process">Proses &amp; Hapus EXIF</string>
+    <string name="processing_label">Memproses foto secara lokal…</string>
+    <string name="result_ready_title">%1$d foto bersih tanpa EXIF siap!</string>
+    <string name="result_saved_public">Semua foto disimpan ke Pictures/Obscura.</string>
+    <string name="action_save_pictures">Simpan ke Pictures/Obscura</string>
+    <string name="action_share">Bagikan Semua</string>
+    <string name="action_close">Tutup</string>
+    <string name="error_generic">Gagal memproses foto.</string>
+</resources>

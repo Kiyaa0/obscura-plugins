@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Strictly offline on-device OCR: zero INTERNET permission. -->
+    <uses-permission android:name="id.obscura.permission.PLUGIN_IPC" />
+
+    <application
+        android:allowBackup="false"
+        android:label="@string/plugin_app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ObscuraPlugin">
+
+        <meta-data
+            android:name="id.obscura.meta.CONTRACT_VERSION"
+            android:value="1" />
+        <meta-data
+            android:name="id.obscura.meta.SUPPORTED_ACTIONS"
+            android:value="id.obscura.action.EXTRACT_TEXT,id.obscura.action.SEARCHABLE_PDF" />
+
+        <activity
+            android:name=".OcrActivity"
+            android:exported="true"
+            android:permission="id.obscura.permission.PLUGIN_IPC"
+            android:theme="@style/Theme.ObscuraPlugin"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="id.obscura.action.EXTRACT_TEXT" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="id.obscura.action.SEARCHABLE_PDF" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+
+</manifest>

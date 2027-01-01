@@ -1,0 +1,18 @@
+<resources>
+    <string name="plugin_app_name">Obscura QR &amp; Barcode</string>
+    <string name="plugin_badge_offline">QR &amp; Barcode · 100% Offline</string>
+    <string name="mode_scan">Pindai QR/Barcode</string>
+    <string name="mode_generate">Buat QR Code</string>
+    <string name="scan_desc">Baca QR Code atau Barcode dari foto galeri maupun halaman PDF (misal e-Meterai, faktur, e-ticket) tanpa internet.</string>
+    <string name="gen_desc">Buat QR Code tajam untuk tautan, teks, atau Wi-Fi secara lokal dan simpan sebagai PNG.</string>
+    <string name="pick_image">Pilih Gambar</string>
+    <string name="pick_pdf">Pilih PDF</string>
+    <string name="qr_input_hint">Masukkan URL, teks, atau WIFI:T:WPA;S:NamaWiFi;P:Sandi;;</string>
+    <string name="action_copy">Salin Hasil</string>
+    <string name="action_save_png">Simpan PNG ke Pictures/Obscura</string>
+    <string name="action_share">Bagikan</string>
+    <string name="copied_notice">Disalin ke papan klip.</string>
+    <string name="saved_notice">QR Code disimpan di Pictures/Obscura.</string>
+    <string name="not_found_notice">Tidak ditemukan QR Code atau Barcode pada berkas ini.</string>
+    <string name="action_close">Tutup</string>
+</resources>

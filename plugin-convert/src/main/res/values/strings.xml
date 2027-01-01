@@ -1,0 +1,29 @@
+<resources>
+    <string name="plugin_app_name">Obscura Convert</string>
+    <string name="plugin_badge_offline">Konversi Lokal · Offline</string>
+
+    <string name="mode_file">Dari Berkas</string>
+    <string name="mode_text">Teks / Markdown</string>
+
+    <string name="file_desc">Pilih berkas TXT, Markdown (.md), HTML, atau Word (.docx) lalu ubah menjadi halaman PDF rapi tanpa internet.</string>
+    <string name="text_desc">Tulis atau tempel catatan / Markdown di bawah (mendukung # Judul, ## Subjudul, dan - Daftar) lalu jadikan PDF.</string>
+
+    <string name="pick_doc_button">Pilih Berkas (TXT / MD / HTML / DOCX)</string>
+    <string name="text_editor_hint"># Judul Dokumen\n\nTulis isi catatan atau tempel teks di sini…</string>
+
+    <string name="paper_label">Ukuran kertas</string>
+    <string name="paper_a4">A4</string>
+    <string name="paper_f4">F4</string>
+    <string name="paper_letter">Letter</string>
+
+    <string name="output_name_label">Nama berkas hasil</string>
+    <string name="action_convert">Ubah ke PDF</string>
+    <string name="processing_label">Menyusun halaman PDF secara lokal…</string>
+    <string name="result_ready_title">PDF berhasil dibuat</string>
+    <string name="result_size_info">Ukuran hasil: %1$s</string>
+    <string name="result_saved_public">Tersimpan di Documents/Obscura</string>
+    <string name="action_save_public">Simpan ke Documents/Obscura</string>
+    <string name="action_share">Bagikan PDF</string>
+    <string name="action_close">Tutup</string>
+    <string name="error_generic">Gagal mengonversi berkas. Pastikan format berkas didukung (.txt, .md, .html, .docx).</string>
+</resources>
