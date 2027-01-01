@@ -1,0 +1,6 @@
+-dontwarn org.bouncycastle.**
+-dontwarn com.gemalto.jp2.**
+-dontwarn java.awt.**
+-dontwarn javax.imageio.**
+-keep class com.tom_roush.pdfbox.** { *; }
+-keep class com.tom_roush.fontbox.** { *; }

@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 2,
+  "contractVersion": 2,
+  "repo": "https://github.com/Kiyaa0/obscura-plugins",
+  "core": {
+    "package": "id.obscura.app",
+    "versionCode": 13,
+    "versionName": "1.0.0",
+    "tag": "v1.0.0"
+  },
+  "plugins": [
+    {
+      "id": "pdftools",
+      "package": "id.obscura.plugin.pdftools",
+      "name": "PDF Tools",
+      "summary": "Gabung, Pisah, dan Kompres PDF 100% offline langsung di dalam Obscura.",
+      "icon": "merge",
+      "action": "id.obscura.action.MERGE_PDF",
+      "delivery": "dynamic",
+      "entryClass": "id.obscura.plugin.pdftools.PdfToolsDynamicPlugin",
+      "tools": [
+        {
+          "title": "Gabung PDF",
+          "action": "id.obscura.action.MERGE_PDF",
+          "icon": "merge"
+        },
+        {
+          "title": "Pisah PDF",
+          "action": "id.obscura.action.SPLIT_PDF",
+          "icon": "split"
+        },
+        {
+          "title": "Kompres PDF",
+          "action": "id.obscura.action.COMPRESS_PDF",
+          "icon": "compress"
+        }
+      ],
+      "available": true,
+      "contractVersion": 2,
+      "versionCode": 6,
+      "versionName": "1.0.0",
+      "tag": "pdftools-v0.6.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/pdftools-v0.6.0/obscura-plugin-pdftools-release.apk",
+      "sha256": "2aab29e967d99a354074fd249365633e5e730250164cea0eaf201bfae2c45433",
+      "sizeBytes": 2013921
+    },
+    {
+      "id": "security",
+      "package": "id.obscura.plugin.security",
+      "name": "PDF Security",
+      "summary": "Kunci AES-256, Buka Kunci, Watermark, dan Hapus Metadata PDF offline.",
+      "icon": "lock",
+      "action": "id.obscura.action.PROTECT_PDF",
+      "delivery": "dynamic",
+      "entryClass": "id.obscura.plugin.security.SecurityDynamicPlugin",
+      "tools": [
+        {
+          "title": "Kunci PDF",
+          "action": "id.obscura.action.PROTECT_PDF",
+          "icon": "lock"
+        },
+        {
+          "title": "Watermark PDF",
+          "action": "id.obscura.action.WATERMARK_PDF",
+          "icon": "sign"
+        },
+        {
+          "title": "Hapus Metadata",
+          "action": "id.obscura.action.STRIP_METADATA",
+          "icon": "shield"
+        }
+      ],
+      "available": true,
+      "contractVersion": 2,
+      "versionCode": 6,
+      "versionName": "1.0.0",
+      "tag": "security-v0.6.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/security-v0.6.0/obscura-plugin-security-release.apk",
+      "sha256": "ef50fae414da81546dfa6863681f44489c80386a659984674bf3068dfc221ae8",
+      "sizeBytes": 1966985
+    },
+    {
+      "id": "ocr",
+      "package": "id.obscura.plugin.ocr",
+      "name": "OCR",
+      "summary": "Ekstrak teks dari foto/PDF dan buat Searchable PDF di perangkat (arm64).",
+      "icon": "ocr",
+      "action": "id.obscura.action.EXTRACT_TEXT",
+      "delivery": "apk",
+      "entryClass": "",
+      "tools": [
+        {
+          "title": "OCR Teks",
+          "action": "id.obscura.action.EXTRACT_TEXT",
+          "icon": "ocr"
+        }
+      ],
+      "available": true,
+      "contractVersion": 2,
+      "versionCode": 6,
+      "versionName": "1.0.0",
+      "tag": "ocr-v0.6.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/ocr-v0.6.0/obscura-plugin-ocr-universal-release.apk",
+      "sha256": "c6dc59a85c619ae0397da3dffd0a2fe2fae5f328cf47d0c68a60780662f0149b",
+      "sizeBytes": 46266802
+    },
+    {
+      "id": "convert",
+      "package": "id.obscura.plugin.convert",
+      "name": "Convert",
+      "summary": "Konversi TXT, Markdown, HTML, dan DOCX ke PDF offline.",
+      "icon": "convert",
+      "action": "id.obscura.action.CONVERT_TO_PDF",
+      "delivery": "dynamic",
+      "entryClass": "id.obscura.plugin.convert.ConvertDynamicPlugin",
+      "tools": [
+        {
+          "title": "Konversi ke PDF",
+          "action": "id.obscura.action.CONVERT_TO_PDF",
+          "icon": "convert"
+        }
+      ],
+      "available": true,
+      "contractVersion": 2,
+      "versionCode": 6,
+      "versionName": "1.0.0",
+      "tag": "convert-v0.6.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/convert-v0.6.0/obscura-plugin-convert-release.apk",
+      "sha256": "d4651999c3a731529e202bfb0c2d2556bbdc8d9c8116d44d9595d81b93318054",
+      "sizeBytes": 93149
+    },
+    {
+      "id": "annotate",
+      "package": "id.obscura.plugin.annotate",
+      "name": "Annotate & Forms",
+      "summary": "Tambah highlight, catatan formulir, dan stempel centang di PDF offline.",
+      "icon": "edit",
+      "action": "id.obscura.action.ANNOTATE_PDF",
+      "delivery": "dynamic",
+      "entryClass": "id.obscura.plugin.annotate.AnnotateDynamicPlugin",
+      "tools": [
+        {
+          "title": "Anotasi PDF",
+          "action": "id.obscura.action.ANNOTATE_PDF",
+          "icon": "edit"
+        }
+      ],
+      "available": true,
+      "contractVersion": 2,
+      "versionCode": 6,
+      "versionName": "1.0.0",
+      "tag": "annotate-v0.6.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/annotate-v0.6.0/obscura-plugin-annotate-release.apk",
+      "sha256": "72b3141b3d1801202160a61e899a88a729ce9ff59e7afbc9f59d11ea93430913",
+      "sizeBytes": 1941013
+    },
+    {
+      "id": "media",
+      "package": "id.obscura.plugin.media",
+      "name": "Media & EXIF",
+      "summary": "Hapus EXIF/GPS, kompres/resize batch, dan konversi JPG/PNG/WebP offline.",
+      "icon": "image",
+      "action": "id.obscura.action.PROCESS_MEDIA",
+      "delivery": "dynamic",
+      "entryClass": "id.obscura.plugin.media.MediaDynamicPlugin",
+      "tools": [
+        {
+          "title": "Media & EXIF",
+          "action": "id.obscura.action.PROCESS_MEDIA",
+          "icon": "image"
+        }
+      ],
+      "available": true,
+      "contractVersion": 2,
+      "versionCode": 6,
+      "versionName": "1.0.0",
+      "tag": "media-v0.6.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/media-v0.6.0/obscura-plugin-media-release.apk",
+      "sha256": "e5b8743f9750416700502057f8124ff4e04c87db5c9f515b6170daee73591c31",
+      "sizeBytes": 94149
+    },
+    {
+      "id": "barcode",
+      "package": "id.obscura.plugin.barcode",
+      "name": "QR & Barcode",
+      "summary": "Pindai QR/Barcode dari gambar atau PDF dan buat QR Code offline.",
+      "icon": "scan",
+      "action": "id.obscura.action.SCAN_BARCODE",
+      "delivery": "dynamic",
+      "entryClass": "id.obscura.plugin.barcode.BarcodeDynamicPlugin",
+      "tools": [
+        {
+          "title": "QR & Barcode",
+          "action": "id.obscura.action.SCAN_BARCODE",
+          "icon": "scan"
+        }
+      ],
+      "available": true,
+      "contractVersion": 2,
+      "versionCode": 6,
+      "versionName": "1.0.0",
+      "tag": "barcode-v0.6.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/barcode-v0.6.0/obscura-plugin-barcode-release.apk",
+      "sha256": "23ba745edc9c6f254397e1db84d1441a646f7625441f8fd6dadd0d8a0e721846",
+      "sizeBytes": 191637
+    },
+    {
+      "id": "archive",
+      "package": "id.obscura.plugin.archive",
+      "name": "Archive ZIP",
+      "summary": "Gabung berkas menjadi ZIP atau ekstrak ZIP secara aman (anti Zip Slip).",
+      "icon": "archive",
+      "action": "id.obscura.action.ARCHIVE_FILES",
+      "delivery": "dynamic",
+      "entryClass": "id.obscura.plugin.archive.ArchiveDynamicPlugin",
+      "tools": [
+        {
+          "title": "Arsip ZIP",
+          "action": "id.obscura.action.ARCHIVE_FILES",
+          "icon": "archive"
+        }
+      ],
+      "available": true,
+      "contractVersion": 2,
+      "versionCode": 6,
+      "versionName": "1.0.0",
+      "tag": "archive-v0.6.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/archive-v0.6.0/obscura-plugin-archive-release.apk",
+      "sha256": "d4c5dd3aea7fc4f266a5d9ce1ae1ae8bb9157ccbd72ebb071074695876249147",
+      "sizeBytes": 88741
+    },
+    {
+      "id": "ai",
+      "package": "id.obscura.plugin.ai",
+      "name": "AI Assistant (BYOK)",
+      "summary": "Ringkas, tanya jawab, & rapikan dokumen pakai API key Gemini/OpenAI milikmu sendiri.",
+      "icon": "ai",
+      "action": "id.obscura.action.AI_ASSIST",
+      "delivery": "dynamic",
+      "entryClass": "id.obscura.plugin.ai.AiDynamicPlugin",
+      "tools": [
+        {
+          "title": "Asisten AI",
+          "action": "id.obscura.action.AI_ASSIST",
+          "icon": "ai"
+        }
+      ],
+      "available": true,
+      "contractVersion": 2,
+      "versionCode": 6,
+      "versionName": "1.0.0",
+      "tag": "ai-v0.6.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/ai-v0.6.0/obscura-plugin-ai-release.apk",
+      "sha256": "722fa7c92bef346310cb67d63e5612d995db0ad7dd87572ec5451e972d5da727",
+      "sizeBytes": 1977205
+    },
+    {
+      "id": "whiteboard",
+      "package": "id.obscura.plugin.whiteboard",
+      "name": "Penjernih Papan Tulis",
+      "summary": "Hapus bayangan lampu, putihkan latar kertas kusut, & pertajam tinta spidol offline.",
+      "icon": "edit",
+      "action": "id.obscura.action.CLEAN_WHITEBOARD",
+      "delivery": "dynamic",
+      "entryClass": "id.obscura.plugin.whiteboard.WhiteboardDynamicPlugin",
+      "tools": [
+        {
+          "title": "Penjernih Papan",
+          "action": "id.obscura.action.CLEAN_WHITEBOARD",
+          "icon": "edit"
+        }
+      ],
+      "available": true,
+      "contractVersion": 2,
+      "versionCode": 6,
+      "versionName": "1.0.0",
+      "tag": "whiteboard-v0.6.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/whiteboard-v0.6.0/obscura-plugin-whiteboard-release.apk",
+      "sha256": "3884c9867c6cf672fe7261861feb51befff20edd88f69d40085debdf976dff6b",
+      "sizeBytes": 91761
+    },
+    {
+      "id": "inspector",
+      "package": "id.obscura.plugin.inspector",
+      "name": "Inspektor Metadata & Hash",
+      "summary": "Audit EXIF/GPS foto, baca metadata PDF, & verifikasi checksum SHA-256 / MD5 offline.",
+      "icon": "shield",
+      "action": "id.obscura.action.INSPECT_FILE",
+      "delivery": "dynamic",
+      "entryClass": "id.obscura.plugin.inspector.InspectorDynamicPlugin",
+      "tools": [
+        {
+          "title": "Inspektor & Hash",
+          "action": "id.obscura.action.INSPECT_FILE",
+          "icon": "shield"
+        }
+      ],
+      "available": true,
+      "contractVersion": 2,
+      "versionCode": 6,
+      "versionName": "1.0.0",
+      "tag": "inspector-v0.6.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/inspector-v0.6.0/obscura-plugin-inspector-release.apk",
+      "sha256": "fa430faacb93f8fa57efa37530bec3c3a571c08920b04153e110541a1662234c",
+      "sizeBytes": 90837
+    }
+  ]
+}

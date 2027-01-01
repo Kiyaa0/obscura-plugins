@@ -1,0 +1,196 @@
+name: Release Plugin APK
+
+on:
+  push:
+    tags:
+      - "pdftools-v*"
+      - "security-v*"
+      - "ocr-v*"
+      - "convert-v*"
+      - "annotate-v*"
+      - "media-v*"
+      - "barcode-v*"
+      - "archive-v*"
+      - "ai-v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag to build (e.g. pdftools-v0.1.0, ai-v0.1.0)"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: obscura-plugins-release
+  cancel-in-progress: false
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Determine Gradle module from tag
+        id: target
+        shell: bash
+        run: |
+          TAG="${{ github.event.inputs.tag || github.ref_name }}"
+          case "$TAG" in
+            pdftools-v*) MODULE="plugin-pdftools"; PLUGIN_ID="pdftools"; VERSION="${TAG#pdftools-v}" ;;
+            security-v*) MODULE="plugin-security"; PLUGIN_ID="security"; VERSION="${TAG#security-v}" ;;
+            ocr-v*)      MODULE="plugin-ocr";      PLUGIN_ID="ocr";      VERSION="${TAG#ocr-v}" ;;
+            convert-v*)  MODULE="plugin-convert";  PLUGIN_ID="convert";  VERSION="${TAG#convert-v}" ;;
+            annotate-v*) MODULE="plugin-annotate"; PLUGIN_ID="annotate"; VERSION="${TAG#annotate-v}" ;;
+            media-v*)    MODULE="plugin-media";    PLUGIN_ID="media";    VERSION="${TAG#media-v}" ;;
+            barcode-v*)  MODULE="plugin-barcode";  PLUGIN_ID="barcode";  VERSION="${TAG#barcode-v}" ;;
+            archive-v*)  MODULE="plugin-archive";  PLUGIN_ID="archive";  VERSION="${TAG#archive-v}" ;;
+            ai-v*)       MODULE="plugin-ai";       PLUGIN_ID="ai";       VERSION="${TAG#ai-v}" ;;
+            *)
+              echo "Unsupported tag format: $TAG" >&2
+              exit 1
+              ;;
+          esac
+          if [ ! -d "$MODULE" ]; then
+            echo "Module directory '$MODULE' does not exist." >&2
+            exit 1
+          fi
+          echo "module=$MODULE" >> "$GITHUB_OUTPUT"
+          echo "plugin_id=$PLUGIN_ID" >> "$GITHUB_OUTPUT"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+
+      - name: Decode and verify signing keystore
+        shell: bash
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+        run: |
+          if [ -n "$KEYSTORE_BASE64" ]; then
+            KEYSTORE_FILE="${RUNNER_TEMP}/obscura-release.jks"
+            printf '%s' "$KEYSTORE_BASE64" | tr -d '[:space:]' | base64 -d > "$KEYSTORE_FILE"
+            echo "KEYSTORE_PATH=$KEYSTORE_FILE" >> "$GITHUB_ENV"
+            keytool -list -keystore "$KEYSTORE_FILE" -storepass "$KEYSTORE_PASSWORD" -alias "$KEY_ALIAS" > /dev/null
+            echo "Keystore verified OK."
+          else
+            echo "KEYSTORE_BASE64 not set; falling back to debug signing."
+          fi
+
+      - name: Build release APKs
+        env:
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          chmod +x gradlew
+          ./gradlew ":${{ steps.target.outputs.module }}:assembleRelease" --no-daemon
+
+      - name: Collect APKs and SHA-256 checksums
+        shell: bash
+        run: |
+          MODULE="${{ steps.target.outputs.module }}"
+          OUT_DIR="release-artifacts"
+          mkdir -p "$OUT_DIR"
+          cp "${MODULE}/build/outputs/apk/release/"*.apk "$OUT_DIR/"
+          (cd "$OUT_DIR" && sha256sum *.apk > SHA256SUMS.txt)
+          ls -lh "$OUT_DIR"
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.target.outputs.tag }}
+          name: Obscura Plugin ${{ steps.target.outputs.tag }}
+          generate_release_notes: true
+          files: |
+            release-artifacts/*.apk
+            release-artifacts/SHA256SUMS.txt
+
+      - name: Update index.json catalog
+        shell: bash
+        env:
+          REPO: ${{ github.repository }}
+          PLUGIN_ID: ${{ steps.target.outputs.plugin_id }}
+          TAG: ${{ steps.target.outputs.tag }}
+          VERSION: ${{ steps.target.outputs.version }}
+          MODULE: ${{ steps.target.outputs.module }}
+        run: |
+          git config user.name "Kiyaa0"
+          git config user.email "orangsaber12@gmail.com"
+          git fetch origin main
+          git checkout -B main origin/main
+
+          python3 - <<'PY'
+          import hashlib, json, os, re
+          from pathlib import Path
+
+          repo = os.environ["REPO"]
+          plugin_id = os.environ["PLUGIN_ID"]
+          tag = os.environ["TAG"]
+          version = os.environ["VERSION"]
+          module = os.environ["MODULE"]
+
+          gradle_file = Path(module) / "build.gradle.kts"
+          version_code = None
+          if gradle_file.is_file():
+              m = re.search(r"versionCode\s*=\s*(\d+)", gradle_file.read_text(encoding="utf-8"))
+              if m:
+                  version_code = int(m.group(1))
+
+          apks = sorted(Path("release-artifacts").glob("*.apk"))
+          if not apks:
+              raise SystemExit("No APKs found in release-artifacts/")
+
+          def sha256_of(path: Path) -> str:
+              h = hashlib.sha256()
+              with path.open("rb") as f:
+                  for chunk in iter(lambda: f.read(65536), b""):
+                      h.update(chunk)
+              return h.hexdigest()
+
+          preferred = next((p for p in apks if "universal" in p.name), None) \
+              or next((p for p in apks if "arm64-v8a" in p.name), None) \
+              or apks[0]
+
+          index_path = Path("index.json")
+          data = json.loads(index_path.read_text(encoding="utf-8"))
+          base_url = f"https://github.com/{repo}/releases/download/{tag}"
+
+          for entry in data.get("plugins", []):
+              if entry.get("id") == plugin_id:
+                  entry["available"] = True
+                  entry["tag"] = tag
+                  entry["versionName"] = version
+                  entry["versionCode"] = version_code if version_code is not None else int(entry.get("versionCode", 0)) + 1
+                  entry["url"] = f"{base_url}/{preferred.name}"
+                  entry["sha256"] = sha256_of(preferred)
+                  entry["sizeBytes"] = preferred.stat().st_size
+                  break
+
+          index_path.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+          PY
+
+          if ! git diff --quiet index.json; then
+            git add index.json
+            git commit -m "chore(catalog): update index.json for ${{ steps.target.outputs.tag }}"
+            git push origin main
+          fi
+
+      - name: Cleanup keystore
+        if: always()
+        shell: bash
+        run: rm -f "${RUNNER_TEMP}/obscura-release.jks"

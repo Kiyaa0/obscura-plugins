@@ -1,0 +1,42 @@
+<resources>
+    <string name="plugin_app_name">Obscura PDF Tools</string>
+    <string name="plugin_badge_offline">Plugin Lokal · Offline</string>
+
+    <string name="mode_merge">Gabung PDF</string>
+    <string name="mode_split">Pisah PDF</string>
+    <string name="mode_compress">Kompres PDF</string>
+
+    <string name="merge_desc">Pilih 2 atau lebih berkas PDF, atur urutannya, lalu gabungkan menjadi satu berkas utuh di perangkatmu.</string>
+    <string name="merge_pick_button">Tambah Berkas PDF</string>
+    <string name="merge_action">Gabung PDF</string>
+    <string name="merge_need_two">Pilih minimal 2 berkas PDF terlebih dahulu.</string>
+    <string name="merge_selected_count">%1$d berkas siap digabung</string>
+
+    <string name="split_desc">Pilih satu berkas PDF lalu tentukan rentang halaman yang ingin diambil (contoh: 1-3, 5, 7-9).</string>
+    <string name="split_pick_button">Pilih Berkas PDF</string>
+    <string name="split_range_label">Rentang halaman (1–%1$d)</string>
+    <string name="split_range_hint">Contoh: 1-3, 5</string>
+    <string name="split_action">Pisah Halaman</string>
+    <string name="split_invalid_range">Rentang halaman tidak valid. Pastikan berada dalam 1–%1$d.</string>
+
+    <string name="compress_desc">Perkecil ukuran PDF untuk dikirim lewat WhatsApp atau email dengan merender ulang tiap halaman secara lokal.</string>
+    <string name="compress_pick_button">Pilih Berkas PDF</string>
+    <string name="compress_preset_label">Tingkat kompresi</string>
+    <string name="compress_preset_light">Ringan (Tajam)</string>
+    <string name="compress_preset_balanced">Seimbang</string>
+    <string name="compress_preset_strong">Kecil Maksimal</string>
+    <string name="compress_action">Kompres PDF</string>
+
+    <string name="output_name_label">Nama berkas hasil</string>
+    <string name="processing_label">Memproses dokumen secara lokal…</string>
+    <string name="result_ready_title">Dokumen selesai diolah</string>
+    <string name="result_size_info">Ukuran hasil: %1$s</string>
+    <string name="result_saved_public">Tersimpan di Documents/Obscura</string>
+    <string name="action_save_public">Simpan ke Documents/Obscura</string>
+    <string name="action_share">Bagikan PDF</string>
+    <string name="action_close">Tutup</string>
+    <string name="action_move_up">Naik</string>
+    <string name="action_move_down">Turun</string>
+    <string name="action_remove">Hapus</string>
+    <string name="error_generic">Gagal memproses berkas PDF. Pastikan berkas tidak rusak atau terkunci sandi.</string>
+</resources>

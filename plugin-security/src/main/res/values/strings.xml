@@ -1,0 +1,50 @@
+<resources>
+    <string name="plugin_app_name">Obscura Security</string>
+    <string name="plugin_badge_offline">Plugin Lokal · Offline</string>
+
+    <string name="mode_protect">Kunci</string>
+    <string name="mode_unlock">Buka</string>
+    <string name="mode_sign">Tanda Tangan</string>
+    <string name="mode_watermark">Watermark</string>
+    <string name="mode_redact">Sensor</string>
+    <string name="mode_metadata">Metadata</string>
+
+    <string name="protect_desc">Lindungi berkas PDF dengan enkripsi sandi AES-256 langsung di perangkatmu.</string>
+    <string name="unlock_desc">Hapus proteksi sandi dari berkas PDF yang kamu miliki sandinya.</string>
+    <string name="sign_desc">Gambar tanda tangan dengan jari, pilih posisi, lalu tempelkan rapi pada halaman terakhir PDF.</string>
+    <string name="watermark_desc">Tambahkan teks watermark tipis diagonal pada seluruh halaman PDF (misal: RAHASIA / HANYA VERIFIKASI).</string>
+    <string name="redact_desc">Sensor permanen (True Raster-Burn): seret jari untuk memblokir NIK/rekening. Area yang disensor dibakar ke raster sehingga teks aslinya musnah dan tidak bisa disalin.</string>
+    <string name="metadata_desc">Hapus jejak penulis, aplikasi pembuat, judul, dan metadata XMP tersembunyi dari PDF.</string>
+
+    <string name="pick_pdf_button">Pilih Berkas PDF</string>
+    <string name="password_label">Kata sandi PDF</string>
+    <string name="password_hint">Masukkan kata sandi…</string>
+    <string name="watermark_label">Teks watermark</string>
+    <string name="watermark_hint">Contoh: HANYA UNTUK VERIFIKASI</string>
+    <string name="sign_pad_label">Gambar tanda tangan di bawah</string>
+    <string name="sign_clear">Hapus Goresan</string>
+    <string name="sign_pos_label">Posisi di halaman</string>
+    <string name="sign_pos_right">Kanan Bawah</string>
+    <string name="sign_pos_center">Tengah Bawah</string>
+    <string name="sign_pos_left">Kiri Bawah</string>
+
+    <string name="action_protect">Kunci PDF (AES-256)</string>
+    <string name="action_unlock">Buka Sandi PDF</string>
+    <string name="action_sign">Tempel Tanda Tangan</string>
+    <string name="action_watermark">Pasang Watermark</string>
+    <string name="action_redact">Sensor Permanen PDF</string>
+    <string name="redact_clear">Hapus Blok</string>
+    <string name="redact_boxes_count">%1$d area sensor pada hal. %2$d</string>
+    <string name="action_strip_metadata">Hapus Metadata</string>
+
+    <string name="output_name_label">Nama berkas hasil</string>
+    <string name="processing_label">Memproses keamanan PDF secara lokal…</string>
+    <string name="result_ready_title">Dokumen selesai diolah</string>
+    <string name="result_size_info">Ukuran hasil: %1$s</string>
+    <string name="result_saved_public">Tersimpan di Documents/Obscura</string>
+    <string name="action_save_public">Simpan ke Documents/Obscura</string>
+    <string name="action_share">Bagikan PDF</string>
+    <string name="action_close">Tutup</string>
+    <string name="error_generic">Gagal memproses PDF. Periksa berkas atau kata sandi yang dimasukkan.</string>
+    <string name="error_need_signature">Gambar tanda tangan terlebih dahulu pada kotak yang tersedia.</string>
+</resources>

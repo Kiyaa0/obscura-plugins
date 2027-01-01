@@ -1,0 +1,35 @@
+<resources>
+    <string name="plugin_app_name">Obscura AI (BYOK)</string>
+    <string name="plugin_badge_byok">Bring Your Own API Key</string>
+    <string name="privacy_notice">API Key disimpan lokal di HP-mu. Teks dokumen hanya dikirim langsung ke penyedia AI pilihanmu saat kamu menekan tombol Proses.</string>
+
+    <string name="settings_toggle_show">Atur API Key</string>
+    <string name="settings_toggle_hide">Tutup Pengaturan</string>
+    <string name="provider_label">Penyedia AI</string>
+    <string name="provider_gemini">Google Gemini</string>
+    <string name="provider_openai">OpenAI-Compatible</string>
+    <string name="api_key_label">API Key milikmu</string>
+    <string name="api_key_hint">Tempel API Key (AIza… atau sk-…)</string>
+    <string name="model_label">Nama Model</string>
+    <string name="endpoint_label">Endpoint URL (OpenAI-Compatible)</string>
+    <string name="action_save_settings">Simpan Pengaturan</string>
+    <string name="action_clear_key">Hapus Key</string>
+    <string name="settings_saved">Pengaturan API Key disimpan lokal.</string>
+
+    <string name="task_summarize">Ringkas</string>
+    <string name="task_qa">Tanya Jawab</string>
+    <string name="task_polish">Rapikan Teks</string>
+
+    <string name="pick_pdf_button">Ekstrak Teks dari PDF</string>
+    <string name="doc_text_hint">Tempel teks dokumen atau pilih PDF di atas…</string>
+    <string name="question_hint">Tulis pertanyaanmu tentang dokumen ini…</string>
+    <string name="action_run">Proses dengan AI</string>
+    <string name="processing_label">Menghubungi penyedia AI pilihanmu…</string>
+    <string name="result_title">Hasil AI</string>
+    <string name="action_copy">Salin</string>
+    <string name="action_share">Bagikan</string>
+    <string name="copied_notice">Disalin ke papan klip.</string>
+    <string name="error_no_key">Masukkan &amp; simpan API Key milikmu terlebih dahulu di Atur API Key.</string>
+    <string name="error_pdf_empty">PDF ini tidak memiliki lapisan teks (gunakan plugin OCR terlebih dahulu untuk PDF hasil foto).</string>
+    <string name="action_close">Tutup</string>
+</resources>

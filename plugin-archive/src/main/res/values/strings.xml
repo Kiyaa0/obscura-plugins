@@ -1,0 +1,20 @@
+<resources>
+    <string name="plugin_app_name">Obscura Archive</string>
+    <string name="plugin_badge_offline">Arsip ZIP · 100% Offline</string>
+    <string name="mode_zip">Buat ZIP</string>
+    <string name="mode_unzip">Buka ZIP</string>
+    <string name="zip_desc">Gabungkan beberapa berkas PDF, foto, atau dokumen menjadi satu arsip ZIP siap kirim tanpa internet.</string>
+    <string name="unzip_desc">Periksa isi berkas ZIP secara aman (anti Zip Slip) lalu bagikan atau ekstrak berkas di dalamnya.</string>
+    <string name="pick_files_button">Tambah Berkas ke ZIP</string>
+    <string name="pick_zip_button">Pilih Berkas .zip</string>
+    <string name="selected_count">%1$d berkas siap dibungkus</string>
+    <string name="action_create_zip">Buat Arsip ZIP</string>
+    <string name="processing_label">Memproses arsip secara lokal…</string>
+    <string name="result_ready_title">Arsip ZIP selesai dibuat</string>
+    <string name="action_save_public">Simpan ke Documents/Obscura</string>
+    <string name="action_share">Bagikan</string>
+    <string name="saved_notice">Disimpan ke Documents/Obscura.</string>
+    <string name="output_name_label">Nama berkas arsip</string>
+    <string name="action_close">Tutup</string>
+    <string name="error_generic">Gagal memproses arsip ZIP.</string>
+</resources>

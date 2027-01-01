@@ -1,0 +1,2 @@
+-keep class id.obscura.contract.** { *; }
+-keep class * implements id.obscura.contract.ObscuraDynamicPlugin { public <init>(); }

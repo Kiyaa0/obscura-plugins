@@ -1,0 +1,3 @@
+-dontwarn com.gemalto.jp2.**
+-keep class id.obscura.contract.** { *; }
+-keep class * implements id.obscura.contract.ObscuraDynamicPlugin { public <init>(); }
