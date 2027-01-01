@@ -37,11 +37,11 @@
       ],
       "available": true,
       "contractVersion": 2,
-      "versionCode": 6,
+      "versionCode": 7,
       "versionName": "1.0.0",
-      "tag": "pdftools-v0.6.0",
-      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/pdftools-v0.6.0/obscura-plugin-pdftools-release.apk",
-      "sha256": "2aab29e967d99a354074fd249365633e5e730250164cea0eaf201bfae2c45433",
+      "tag": "pdftools-v1.0.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/pdftools-v1.0.0/obscura-plugin-pdftools-release.apk",
+      "sha256": "3d37ff4104f4fb8da5a0bd006db4fae2740a98cdb590271657cf3a505df1280b",
       "sizeBytes": 2013921
     },
     {
@@ -72,12 +72,12 @@
       ],
       "available": true,
       "contractVersion": 2,
-      "versionCode": 6,
+      "versionCode": 7,
       "versionName": "1.0.0",
-      "tag": "security-v0.6.0",
-      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/security-v0.6.0/obscura-plugin-security-release.apk",
-      "sha256": "ef50fae414da81546dfa6863681f44489c80386a659984674bf3068dfc221ae8",
-      "sizeBytes": 1966985
+      "tag": "security-v1.0.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/security-v1.0.0/obscura-plugin-security-release.apk",
+      "sha256": "9acac116b661e091161ecf46c99faf8d8fc66abecee4de5d2d383ea4918a8825",
+      "sizeBytes": 1966981
     },
     {
       "id": "ocr",
@@ -97,12 +97,12 @@
       ],
       "available": true,
       "contractVersion": 2,
-      "versionCode": 6,
+      "versionCode": 7,
       "versionName": "1.0.0",
-      "tag": "ocr-v0.6.0",
-      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/ocr-v0.6.0/obscura-plugin-ocr-universal-release.apk",
-      "sha256": "c6dc59a85c619ae0397da3dffd0a2fe2fae5f328cf47d0c68a60780662f0149b",
-      "sizeBytes": 46266802
+      "tag": "ocr-v1.0.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/ocr-v1.0.0/obscura-plugin-ocr-universal-release.apk",
+      "sha256": "2d618ce00f59f1de4dad15b4448210c482ecef9b7caf952628f51436d05bfdb7",
+      "sizeBytes": 46266798
     },
     {
       "id": "convert",
@@ -122,11 +122,11 @@
       ],
       "available": true,
       "contractVersion": 2,
-      "versionCode": 6,
+      "versionCode": 7,
       "versionName": "1.0.0",
-      "tag": "convert-v0.6.0",
-      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/convert-v0.6.0/obscura-plugin-convert-release.apk",
-      "sha256": "d4651999c3a731529e202bfb0c2d2556bbdc8d9c8116d44d9595d81b93318054",
+      "tag": "convert-v1.0.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/convert-v1.0.0/obscura-plugin-convert-release.apk",
+      "sha256": "7ae55f581acac1f7acaea7843ad460229d3c000bdd6874ce938631f8a974be99",
       "sizeBytes": 93149
     },
     {
@@ -147,12 +147,12 @@
       ],
       "available": true,
       "contractVersion": 2,
-      "versionCode": 6,
+      "versionCode": 7,
       "versionName": "1.0.0",
-      "tag": "annotate-v0.6.0",
-      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/annotate-v0.6.0/obscura-plugin-annotate-release.apk",
-      "sha256": "72b3141b3d1801202160a61e899a88a729ce9ff59e7afbc9f59d11ea93430913",
-      "sizeBytes": 1941013
+      "tag": "annotate-v1.0.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/annotate-v1.0.0/obscura-plugin-annotate-release.apk",
+      "sha256": "2f64bfc0b98d8218b1d9e1937d39741f2b7797352423b50cd5028b275465b0bc",
+      "sizeBytes": 1941009
     },
     {
       "id": "media",
@@ -172,12 +172,12 @@
       ],
       "available": true,
       "contractVersion": 2,
-      "versionCode": 6,
+      "versionCode": 7,
       "versionName": "1.0.0",
-      "tag": "media-v0.6.0",
-      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/media-v0.6.0/obscura-plugin-media-release.apk",
-      "sha256": "e5b8743f9750416700502057f8124ff4e04c87db5c9f515b6170daee73591c31",
-      "sizeBytes": 94149
+      "tag": "media-v1.0.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/media-v1.0.0/obscura-plugin-media-release.apk",
+      "sha256": "b96a09fb92b492670cd528eeb67f53f2772dbb8581fef0c5df9947c669d6144a",
+      "sizeBytes": 94145
     },
     {
       "id": "barcode",
@@ -197,12 +197,12 @@
       ],
       "available": true,
       "contractVersion": 2,
-      "versionCode": 6,
+      "versionCode": 7,
       "versionName": "1.0.0",
-      "tag": "barcode-v0.6.0",
-      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/barcode-v0.6.0/obscura-plugin-barcode-release.apk",
-      "sha256": "23ba745edc9c6f254397e1db84d1441a646f7625441f8fd6dadd0d8a0e721846",
-      "sizeBytes": 191637
+      "tag": "barcode-v1.0.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/barcode-v1.0.0/obscura-plugin-barcode-release.apk",
+      "sha256": "486041326487f8cd58313bf1865ca846ff8e589e3772642c5a622342719ab6bf",
+      "sizeBytes": 191633
     },
     {
       "id": "archive",
@@ -222,11 +222,11 @@
       ],
       "available": true,
       "contractVersion": 2,
-      "versionCode": 6,
+      "versionCode": 7,
       "versionName": "1.0.0",
-      "tag": "archive-v0.6.0",
-      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/archive-v0.6.0/obscura-plugin-archive-release.apk",
-      "sha256": "d4c5dd3aea7fc4f266a5d9ce1ae1ae8bb9157ccbd72ebb071074695876249147",
+      "tag": "archive-v1.0.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/archive-v1.0.0/obscura-plugin-archive-release.apk",
+      "sha256": "a35987a20cc10d801cffdb501108229dfb67cdeb61d3e59447e2dcfc8b228541",
       "sizeBytes": 88741
     },
     {
@@ -247,11 +247,11 @@
       ],
       "available": true,
       "contractVersion": 2,
-      "versionCode": 6,
+      "versionCode": 7,
       "versionName": "1.0.0",
-      "tag": "ai-v0.6.0",
-      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/ai-v0.6.0/obscura-plugin-ai-release.apk",
-      "sha256": "722fa7c92bef346310cb67d63e5612d995db0ad7dd87572ec5451e972d5da727",
+      "tag": "ai-v1.0.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/ai-v1.0.0/obscura-plugin-ai-release.apk",
+      "sha256": "56978658ce340fd5346161be2f7983b3af2f8821768193dafaee08dd4d60ad5b",
       "sizeBytes": 1977205
     },
     {
@@ -272,12 +272,12 @@
       ],
       "available": true,
       "contractVersion": 2,
-      "versionCode": 6,
+      "versionCode": 7,
       "versionName": "1.0.0",
-      "tag": "whiteboard-v0.6.0",
-      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/whiteboard-v0.6.0/obscura-plugin-whiteboard-release.apk",
-      "sha256": "3884c9867c6cf672fe7261861feb51befff20edd88f69d40085debdf976dff6b",
-      "sizeBytes": 91761
+      "tag": "whiteboard-v1.0.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/whiteboard-v1.0.0/obscura-plugin-whiteboard-release.apk",
+      "sha256": "7c24d5c1c9fcfe52535c2dcac25cea8904112852f599f1d9de6e6b637c428aef",
+      "sizeBytes": 91757
     },
     {
       "id": "inspector",
@@ -297,11 +297,11 @@
       ],
       "available": true,
       "contractVersion": 2,
-      "versionCode": 6,
+      "versionCode": 7,
       "versionName": "1.0.0",
-      "tag": "inspector-v0.6.0",
-      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/inspector-v0.6.0/obscura-plugin-inspector-release.apk",
-      "sha256": "fa430faacb93f8fa57efa37530bec3c3a571c08920b04153e110541a1662234c",
+      "tag": "inspector-v1.0.0",
+      "url": "https://github.com/Kiyaa0/obscura-plugins/releases/download/inspector-v1.0.0/obscura-plugin-inspector-release.apk",
+      "sha256": "b89824597853c10767aa89a01d10f152cbaa65cc404eaf7e537b055a943687a4",
       "sizeBytes": 90837
     }
   ]
