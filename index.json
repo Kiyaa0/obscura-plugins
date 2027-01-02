@@ -4,9 +4,9 @@
   "repo": "https://github.com/Kiyaa0/obscura-plugins",
   "core": {
     "package": "id.obscura.app",
-    "versionCode": 13,
-    "versionName": "1.0.0",
-    "tag": "v1.0.0"
+    "versionCode": 14,
+    "versionName": "1.0.1",
+    "tag": "v1.0.1"
   },
   "plugins": [
     {
